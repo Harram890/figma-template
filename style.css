@@ -1,0 +1,290 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.template{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+body{
+      font-family: "Montserrat", sans-serif;
+      overflow-x: hidden;
+}
+.nav-bar{
+    padding-top: 32px;
+    padding-bottom: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    width: 100%;
+}
+.nav-bar h2{
+    font-size: 25px;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+}
+ .buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+   
+    gap: 5px;
+    font-size: 5px;
+    
+}
+.b1{
+    background-color: white;
+    border: none;
+    padding-inline:25px;
+    margin-right: 50px;
+}
+.background{
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    background-image:url(./assests/Mask\ Group.jpg);
+    width: 100%;
+    height: 100vh;
+}
+.text{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   text-align: left;
+     background-color: #DFE9F4;
+     width: 30%;
+     height: 60%;
+     margin-left: 800px;
+     padding-inline: 20px;
+     
+    
+}
+.text button{
+       background-color:#054C73 ;
+       width: 35%;
+       height: 40px;
+       border-radius: 100px;
+}
+.icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color:#DFE9F4 ;
+    gap: 20%;
+    padding-block: 20px;
+    padding-inline: 20px;
+}
+
+
+.box1{
+    display: flex;
+    flex-direction:row;
+    gap: 9px;
+}
+.box2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size:30px;
+   
+}
+.box1 p{
+    font-size: 15px;
+    padding-top: 5px;
+    font-weight: 200;
+}
+
+.services{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+.service5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 32px;
+    padding-top: 35px;
+}
+
+.services img{
+    width: 70%;
+    padding-top: 32px;
+    padding-inline: 160px;
+    padding-bottom: 35px;
+}
+.service1{
+    display: flex;
+    flex-direction: row;
+    background-color: #DFE9F4;
+    justify-content: center;
+    height: 50%;
+}
+.box4{
+    
+   display: flex;
+   flex-direction: column;
+   
+   justify-content: center;
+   
+}
+.box4 button{
+      background-color:#054C73 ;
+       width: 35%;
+       height: 40px;
+       border-radius: 100px;
+       border: none;
+       color: white;
+       font-weight: bold;
+       margin-top: 20px;
+}
+.box4 p{
+    font-size: 15px;
+    font-weight: 200;
+}
+
+.image2{
+    display: flex;
+    width: 50%;
+    height: 70vh;
+    padding-bottom: 35px;
+    justify-content: right;
+    padding-top: 32px;
+}
+.service2{
+    display: flex;
+    flex-direction: column;
+
+}
+.box5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding-top: 32px;
+}
+.image3{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+padding-block: 32px;
+height: 30%;
+}
+.service3{
+    display: flex;
+    flex-direction: column;
+    padding-block:32px;
+padding-bottom: 32px;
+}
+.box6{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 32px;
+}
+.image-4{
+    display: flex;
+    flex-direction: row;
+    
+    justify-content: center;
+    width: 100%;
+    padding-left:15px ;
+    height: 40%;
+    gap: 20px;
+    font-size: 15px;
+    color: #666666;
+}
+.image-4 h2{
+    color: black;
+}
+.service4{
+    padding-top:32px ;
+    display: flex;
+    flex-direction: column;
+    background-color: #f2f5ff;
+    width: 100%;
+    height:50% ;
+}
+.material{
+    font-size: ;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.material p{
+    font-size:12px ;
+    color: #666666;
+}
+.volume{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-bottom: 40px;
+    
+    
+}
+
+.volume .p11{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: #054C73;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-inline: 15px;
+}
+.p10{
+    background-color: white;
+   color: #666666;
+     padding-top: 8px;
+    padding-bottom: 8px;
+     padding-inline: 15px;
+     font-size: small;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    background-color: #054C73;
+    color: white;
+    padding-top: 32px;
+    margin-bottom: 80px;
+    
+}
+.material1{
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+}
+.material1 p{
+    font-size: small;
+    font-weight: 100;
+}
+.material2{
+     display: flex;
+    flex-direction: column;
+    justify-content: right;
+}
+.image5{
+    padding-top: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    width: 100%;
+    gap: 15px;
+    height: 50%;
+}
+.material2 h2{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+
